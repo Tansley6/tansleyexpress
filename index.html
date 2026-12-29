@@ -296,7 +296,7 @@ nav{flex:0 0 auto}
       <div class="cats">
         <a class="cat" href="#main" data-go="Story Books"><span class="cat-covers" aria-hidden="true"><img src="thumb-benny.webp" loading="lazy" alt=""><img src="thumb-milo.webp" loading="lazy" alt=""><img src="thumb-nina.webp" loading="lazy" alt=""></span><h3>Story Books</h3><p>Picture books and longer reads to enjoy together.</p></a>
         <a class="cat" href="#main" data-go="Handwriting and Pencil Control"><span class="cat-covers" aria-hidden="true"><img src="thumb-my-first-tracing.webp" loading="lazy" alt=""><img src="thumb-trace-and-colour-fun.webp" loading="lazy" alt=""></span><h3>Handwriting and Pencil Control</h3><p>Tracing, letters, numbers and pencil control.</p></a>
-        <a class="cat" href="#main" data-go="Bilingual Editions"><span class="cat-covers" aria-hidden="true"><img src="thumb-traccia-e-colora.webp" loading="lazy" alt=""></span><h3>Bilingual Editions</h3><p>Pencil control in Italian. More languages to come.</p></a>
+        <a class="cat" href="#main" data-go="Bilingual Editions"><span class="cat-covers" aria-hidden="true"><img src="thumb-empiezo-a-trazar.webp" loading="lazy" alt=""><img src="thumb-traccia-e-colora.webp" loading="lazy" alt=""><img src="thumb-pregrafismo.webp" loading="lazy" alt=""></span><h3>Bilingual Editions</h3><p>Tracing and handwriting in Italian and Spanish.</p></a>
         <a class="cat" href="#main" data-go="Maths and Puzzles"><span class="cat-covers" aria-hidden="true"><img src="thumb-hopmath.webp" loading="lazy" alt=""><img src="thumb-autumnriddles.webp" loading="lazy" alt=""><img src="thumb-autumn90.webp" loading="lazy" alt=""></span><h3>Maths and Puzzles</h3><p>Riddles and word searches.</p></a>
         <a class="cat" href="#main" data-go="Fun Facts and Learning"><span class="cat-covers" aria-hidden="true"><img src="thumb-dinosaur.webp" loading="lazy" alt=""><img src="thumb-ocean.webp" loading="lazy" alt=""><img src="thumb-autumnfacts.webp" loading="lazy" alt=""></span><h3>Fun Facts and Learning</h3><p>Dinosaurs, oceans, seasons and our planet.</p></a>
         <a class="cat" href="#main" data-go="Colouring Books"><span class="cat-covers" aria-hidden="true"><img src="thumb-xmascol.webp" loading="lazy" alt=""></span><h3>Colouring Books</h3><p>Calm, creative pages to colour and keep.</p></a>
@@ -417,10 +417,10 @@ const ALL_BOOKS = [
   {school:true, cat:"Handwriting and Pencil Control", title:"Trace and Colour Fun (Pencil Control)", text:"Pencil control for little hands. Lines, shapes and colouring to practise before writing begins. The Amazon paperback has a different cover and US spelling.", img:"trace-and-colour-fun", price:"R99", buy:"https://payhip.com/b/14DVH", amazon:"https://www.amazon.com/dp/B0DZVT3W46"},
 
   /* ---- Bilingual Editions ---- */
-  {hide:true, noNote:true, cat:"Bilingual Editions", title:"Spanish Pencil Control Book", text:"Pencil control practice with Spanish and English words.", img:"spanishpencil", buy:""},
-  {hide:true, noNote:true, cat:"Bilingual Editions", title:"Spanish Handwriting Book", text:"Handwriting practice with Spanish and English words.", img:"spanishhand", buy:""},
-  {cat:"Bilingual Editions", title:"Traccia e Colora (Italian Pencil Control)", text:"Pencil control practice in Italian.", img:"traccia-e-colora", buy:"", amazon:"https://www.amazon.com/dp/B0FL7KWVXV"},
-  {hide:true, noNote:true, cat:"Bilingual Editions", title:"Italian Handwriting Book", text:"Handwriting practice with Italian and English words.", img:"italianhand", buy:""},
+  {cat:"Bilingual Editions", title:"Traza y Colorea (Spanish Pencil Control)", text:"Pencil control practice with Spanish and English words.", img:"traza-y-colorea", price:"R99", buy:"https://payhip.com/b/vtcEX"},
+  {cat:"Bilingual Editions", title:"Empiezo a Trazar (Spanish Handwriting)", text:"Handwriting practice with Spanish and English words.", img:"empiezo-a-trazar", price:"R99", buy:"https://payhip.com/b/Tv7br"},
+  {cat:"Bilingual Editions", title:"Traccia e Colora (Italian Pencil Control)", text:"Pencil control practice with Italian and English words.", img:"traccia-e-colora", price:"R99", buy:"https://payhip.com/b/JvrAZ", amazon:"https://www.amazon.com/dp/B0FL7KWVXV"},
+  {cat:"Bilingual Editions", title:"Il Mio Primo Libro di Pregrafismo (Italian Handwriting)", text:"Handwriting practice with Italian and English words.", img:"pregrafismo", price:"R99", buy:"https://payhip.com/b/17FLP"},
   {hide:true, noNote:true, cat:"Bilingual Editions", title:"Japanese Pencil Control Book", text:"Pencil control practice with Japanese and English words.", img:"japanesepencil", buy:""},
   {hide:true, noNote:true, cat:"Bilingual Editions", title:"Japanese Handwriting Book", text:"Handwriting practice with Japanese and English words.", img:"japanesehand", buy:""},
 
@@ -472,7 +472,7 @@ function card(b){
     ? `<div class="pic"><img src="${esc(b.img)}.webp" alt="" loading="lazy"></div>`
     : `<div class="pic text">${esc(b.title)}</div>`;
   const localPrice = b.price ? (/^R\s?/i.test(String(b.price)) ? String(b.price) : "R " + String(b.price)) : "";
-  const price = localPrice && !b.amazon ? `<p class="price">${esc(localPrice)}</p>` : "";
+  const price = localPrice && !b.amazon && !b.buy ? `<p class="price">${esc(localPrice)}</p>` : "";
   const amazonStatus = AMAZON_AVAILABLE.has(b.title) ? "Paperback available on Amazon" : "Paperback available on Amazon soon";
   const buy = b.buy
     ? `<a class="btn small" href="${esc(b.buy)}">${localPrice ? "Buy the PDF: " + esc(localPrice) : "Buy the PDF"}</a>`
