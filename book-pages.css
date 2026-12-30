@@ -1,0 +1,52 @@
+/* Shared look for the book pages and the back to school page (matches index.html). */
+:root{--navy:#0E2A47;--sage:#A7B89A;--sage-deep:#526849;--peach:#F3C9B2;--lavender:#D7C7E6;--cream:#F7F2E9;--paper:#FFFCF6;--line:#D8D0C2;--display:"Fredoka","Trebuchet MS",sans-serif;--body:"Lexend","Verdana",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--navy);font-family:var(--body);font-size:18px;line-height:1.7}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--sage-deep);outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.75rem 1rem;z-index:20}
+header{background:var(--paper);border-bottom:2px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.2rem 1.4rem;padding:.6rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:600 24px/1.1 var(--display)}
+.brand img{width:50px;height:50px;object-fit:contain}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 1.2rem}
+nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;font-weight:600;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--sage-deep)}
+main{padding:1.2rem 0 3rem}
+.crumb{margin:0 0 1rem}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.2;margin:0 0 .6rem}
+h1{font-size:clamp(2rem,5vw,3rem)}h2{font-size:clamp(1.6rem,4vw,2.1rem)}h3{font-size:1.3rem}
+p{margin:0 0 1rem;max-width:42rem}
+.sub{font-size:20px;font-weight:600;color:var(--sage-deep)}
+.book{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(1.4rem,4vw,3rem);align-items:start}
+.book>img{width:100%;border-radius:8px;box-shadow:0 14px 28px rgba(14,42,71,.24)}
+.buy{margin:1.3rem 0;padding:1.1rem 1.2rem;background:var(--paper);border:2px solid var(--line);border-radius:14px 14px 14px 4px;max-width:42rem}
+.buy p{margin:0 0 .8rem}.buy p:last-child{margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:0 0 .8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.3rem;border:2px solid var(--navy);border-radius:14px;background:var(--navy);color:var(--cream);font-weight:600;line-height:1.25;text-align:center;text-decoration:none}
+.btn:hover{background:#193d5f}
+.btn.secondary{background:transparent;color:var(--navy)}.btn.secondary:hover{background:#ece5d9}
+section{margin-top:2.6rem}
+.list{margin:0;padding:0;list-style:none;max-width:42rem}
+.list li{padding:.35rem 0 .35rem 1.9rem;position:relative}
+.list li:before{content:"✦";position:absolute;left:.2rem;color:#A8792B}
+.samples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.samples img{width:100%;border:2px solid var(--line);border-radius:8px;background:#fff}
+.note{padding:.9rem 1.1rem;background:#E9EFE4;border-left:6px solid var(--sage-deep);border-radius:4px 14px 14px 14px;max-width:44rem}
+.note p:last-child{margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.cards.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{display:flex;flex-direction:column;background:var(--paper);border:2px solid var(--line);border-radius:14px 14px 14px 4px;overflow:hidden}
+.card .in{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card .btns{margin:auto 0 0}
+.card.side{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:start}
+.card.side img{width:100%}
+.card.side .btn,.cards.four .btn{width:100%}
+footer{background:var(--navy);color:var(--cream);padding:1.5rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.5rem}
+footer a{color:var(--cream)}
+@media(max-width:900px){.cards.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.wrap{width:min(100% - 32px,600px)}.book{grid-template-columns:1fr}.book>img{max-width:270px;margin:0 auto}.samples,.cards.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.cards{grid-template-columns:1fr}.btn{width:100%}nav ul{gap:0 1.1rem}}
+@media(max-width:420px){.card.side{grid-template-columns:112px minmax(0,1fr)}}
