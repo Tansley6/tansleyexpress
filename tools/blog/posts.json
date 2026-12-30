@@ -1,0 +1,27 @@
+{
+  "signup": false,
+  "topics": [
+    {"id":"writing","name":"Learning to write","text":"Pencil grip, tired hands, messy pages and what helps."},
+    {"id":"homework","name":"Calmer homework","text":"Getting through the afternoon without a battle."},
+    {"id":"reading","name":"Reading and dyslexia","text":"Ways in, for children who find reading hard."},
+    {"id":"feelings","name":"Big feelings","text":"Overwhelm, meltdowns and staying close."}
+  ],
+  "coming": [
+    {"topic":"writing","title":"Grip, pressure and tired hands"},
+    {"topic":"writing","title":"Tools, tracing and left hands: what helps"},
+    {"topic":"reading","title":"Reading aloud with a child who finds reading hard"}
+  ],
+  "posts": [
+    {
+      "slug":"why-homework-was-causing-so-much-stress-in-our-home",
+      "title":"Why homework was causing so much stress in our home, and what finally helped",
+      "seo":"Homework Battles: What Finally Helped in Our Home",
+      "desc":"A teacher and mum on why homework was a daily battle at home, the one question that changed it, and why sitting near your child counts as helping.",
+      "topic":"homework","date":"2027-01-10","minutes":5,
+      "pic":"homework.webp","alt":"A girl writes in a notebook at a kitchen table while her mum sits near her.",
+      "summary":"Homework felt like a battle because my daughter came home with an empty tank. What helped was letting her choose where to start, and sitting near her.",
+      "try":["Ask, \"What homework do you have today?\" Let your child explain it in their own words.","Then ask, \"Which one would you like to start with?\"","Sit near them. You don't have to do anything else."],
+      "book":{"img":"my-first-tracing","line":"For younger brothers and sisters, or a child just starting school. One calm page at the table while the homework gets done."}
+    }
+  ]
+}

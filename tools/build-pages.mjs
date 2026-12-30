@@ -58,6 +58,7 @@ function shell({ title, desc, path, image, ld, body, school }) {
         <li><a href="/#books">Bookshop</a></li>
         <li><a href="/back-to-school"${school ? ' aria-current="page"' : ""}>Back to school</a></li>
         <li><a href="https://tansleytales.com">Free stories</a></li>
+        <li><a href="/blogs/tansley-express-blogs/">For parents</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>

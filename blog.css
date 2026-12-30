@@ -1,0 +1,33 @@
+/* The parents' blog. Uses the colours and buttons from book-pages.css. */
+.lead{font-size:20px}
+.tag{font-weight:600;color:var(--sage-deep);margin:0 0 .4rem}
+.small{font-size:16px}
+.latest{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:center;margin-top:1.6rem}
+.latest img{border-radius:14px 14px 14px 4px}
+.latest h2 a{text-decoration:none}.latest h2 a:hover{text-decoration:underline}
+.week,.free{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(1.2rem,3vw,2.2rem);align-items:center;padding:clamp(1.2rem,3vw,2rem);border-radius:14px 14px 14px 4px}
+.week{background:var(--peach)}.week .tag{color:var(--navy)}
+.week img{border-radius:6px;box-shadow:0 10px 22px rgba(14,42,71,.24)}
+.free{background:#E9EFE4;grid-template-columns:minmax(0,320px) minmax(0,1fr)}
+.week p:last-child,.free p:last-child{margin-bottom:0}
+.free .btn{margin-bottom:.8rem}
+.free label{display:block;font-weight:600;margin-bottom:.3rem}
+.free input[type=email]{width:100%;max-width:26rem;min-height:52px;padding:.6rem .9rem;font:inherit;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:14px}
+.free .tick{font-weight:400;display:flex;gap:.7rem;align-items:flex-start;margin:.9rem 0 1rem;max-width:34rem}
+.free .tick input{flex:none;width:26px;height:26px;margin:.15rem 0 0;accent-color:var(--navy)}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.2rem}
+.topic{padding:1.2rem 1.3rem;border-radius:14px 14px 14px 4px;background:var(--paper);border:2px solid var(--line)}
+.topic p{margin-bottom:.6rem}.topic ul{margin:0;padding-left:1.2rem}.topic li{margin:.35rem 0}
+.post{max-width:42rem;margin:0 auto}
+.post h1{font-size:clamp(1.9rem,4.6vw,2.7rem)}
+.post h2{margin:2.2rem 0 .6rem;font-size:clamp(1.45rem,3.6vw,1.8rem)}
+.post p{font-size:19px;line-height:1.8;margin-bottom:1.15rem}
+.post .small{font-size:16px}
+.by{display:flex;align-items:center;gap:.9rem;margin:1rem 0 1.4rem}.by p{margin:0;font-size:17px;line-height:1.5}
+.by img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+figure{margin:0 0 1.6rem}figure img{border-radius:14px 14px 14px 4px}figcaption{font-size:16px;margin-top:.4rem}
+.post .note{margin:0 0 1.6rem}.post .note p{margin:0}
+.try{margin:2.4rem 0 1.6rem;padding:1.3rem 1.5rem;background:var(--lavender);border-radius:14px 14px 14px 4px}
+.try h2{margin-top:0}.try ol{margin:0;padding-left:1.4rem;font-size:19px}.try li{margin:.5rem 0;padding-left:.3rem}
+@media(max-width:760px){.latest,.free{grid-template-columns:1fr}.week{grid-template-columns:110px minmax(0,1fr);align-items:start}.free img{max-width:300px}}
+button.btn{font:inherit;font-weight:600;cursor:pointer}

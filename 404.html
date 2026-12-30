@@ -15,7 +15,8 @@
   if (/^\/(products|collections|cart|checkout|search)(\/|$)/.test(p)) target = '/#books';
   else if (/^\/pages\/(contact|contact-us)/.test(p)) target = '/#contact';
   else if (/^\/pages\/(about|about-us|our-story)/.test(p)) target = '/#about';
-  else if (/^\/(blogs|pages|account)(\/|$)/.test(p)) target = '/';
+  else if (/^\/blogs(\/|$)/.test(p)) target = '/blogs/tansley-express-blogs/';
+  else if (/^\/(pages|account)(\/|$)/.test(p)) target = '/';
   if (target) location.replace(target);
   else setTimeout(function () { location.replace('/'); }, 5000);
 })();
