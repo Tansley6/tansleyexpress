@@ -185,7 +185,7 @@ fill("start-grid", "start-grid", BOOKS.filter(b => b.school));
 fill("grid", "grid", BOOKS);
 write("index.html", index);
 
-const urls = ["/", "/back-to-school", ...PAGES.map(p => p.url), "/spelling-app.html", "/refunds.html", "/privacy.html"];
+const urls = ["/", "/back-to-school", ...PAGES.map(p => p.url), "/spelling-app.html", "/phonics-app.html", "/refunds.html", "/privacy.html"];
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}
