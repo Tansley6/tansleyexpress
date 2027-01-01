@@ -101,7 +101,7 @@ for (const p of PAGES) {
 ${p.intro.map(x => `        <p>${esc(x)}</p>`).join("\n")}
         <div class="buy">
           <div class="btns"><a class="btn" href="${esc(p.buy)}">Buy the PDF: ${esc(p.price)}</a>${p.amazon ? `<a class="btn secondary" href="${esc(p.amazon)}">Paperback on Amazon</a>` : ""}</div>
-          <p>A ${p.pages}-page PDF to print at home. You buy it through Payhip, in rand. To print on A4, choose "Fit to page".${p.amazonNote ? " " + esc(p.amazonNote) : ""}</p>
+          <p>A ${p.pages}-page PDF to print at home. You buy it through Payhip, in rand. ${p.printNote ? esc(p.printNote) : 'To print on A4, choose "Fit to page".'}${p.amazonNote ? " " + esc(p.amazonNote) : ""}</p>
         </div>
       </div>
     </div>
@@ -114,7 +114,7 @@ ${li(p.inside)}
     <section>
       <h2>Look inside</h2>
       <div class="samples">
-${p.samples.map((s, i) => `        <img src="/products/pictures/${p.img}-${i + 1}.webp" width="480" height="621" loading="lazy" alt="${esc(s[1])}">`).join("\n")}
+${p.samples.map((s, i) => `        <img src="/products/pictures/${p.img}-${i + 1}.webp" width="480" height="${p.sampleHeight || 621}" loading="lazy" alt="${esc(s[1])}">`).join("\n")}
       </div>
     </section>
     <section>
@@ -153,6 +153,12 @@ ${sideCard(mft, "Start here if your child can follow a line and is ready for let
       <p>Instructions in Spanish or Italian, with English words too.</p>
       <div class="cards">
 ${["traza", "empiezo-a-trazar", "traccia", "il-mio-primo-libro-di-pregrafismo"].map(k => sideCard(byKey(k))).join("\n")}
+      </div>
+    </section>
+    <section>
+      <h2>Help with homework</h2>
+      <div class="cards">
+${sideCard(byKey("tracker"), "For children who already have homework. One place for tasks, due dates and projects.")}
       </div>
     </section>
     <section>

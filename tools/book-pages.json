@@ -46,5 +46,23 @@
  "inside":["Lines and patterns to warm up the hand","Shapes to trace and colour, named in Italian and English","Numbers 1 to 30 to trace, count and write","The whole alphabet, in capital and small letters","Find and trace pages, and missing numbers and letters","I can write my name, and common Italian words","A guide for parents on holding a pencil, in Italian"],
  "good":"A good choice if your child can already follow a line and is ready for letters and numbers in Italian. For lines and shapes first, see Traccia e Colora.",
  "pages":205,"lang":"it","next":["traccia","my-first-tracing-workbook"],
- "samples":[[37,"Pentagons, rhombuses and hexagons named in Italian and English"],[46,"The number 6 to count, colour and trace"],[118,"The letter G to trace, with a giraffe"],[161,"Common Italian words to trace and write"]]}
+ "samples":[[37,"Pentagons, rhombuses and hexagons named in Italian and English"],[46,"The number 6 to count, colour and trace"],[118,"The letter G to trace, with a giraffe"],[161,"Common Italian words to trace and write"]]},
+  {
+    "img": "homework-tracker",
+    "slug": "tracker",
+    "name": "Homework and Assignment Tracker",
+    "sub": "Homework planner for primary school and high school",
+    "seo": "Homework and Assignment Tracker to Print (PDF)",
+    "desc": "Printable homework and assignment tracker for primary school and high school. 45 undated weeks, a timetable and project planning pages. PDF, R99.",
+    "intro": ["Write the task down. See when it is due. Tick it when it is done.", "This homework planner has 45 undated weeks, so your child can start at any time of the year. Missed a week? Start again on the next free page."],
+    "inside": ["Space for each school day and the weekend", "Subject, task, due date and a box to tick", "A weekly page to look ahead and note a win", "Planning pages for assignments and projects", "A school timetable and a page for goals", "A filled-in example to show how it works"],
+    "good": "A good choice if homework gets forgotten, or if long lists feel like too much. The pages are dyslexia-friendly, with clear letters, short sentences and room to write.",
+    "printNote": "It is made for A4 paper. Print one week at a time to save ink.",
+    "amazonNote": "The Amazon paperback has US spelling and says Middle School and High School on the cover.",
+    "pages": 209,
+    "lang": "en",
+    "sampleHeight": 680,
+    "next": ["my-first-tracing-workbook", "trace-and-colour-fun"],
+    "samples": [[3, "An example school day with maths and English homework filled in"], [6, "Monday and Tuesday homework pages with boxes to tick"], [9, "Looking ahead page with space for dates and a win"], [27, "Project plan page with first step and next step"]]
+  }
 ]
