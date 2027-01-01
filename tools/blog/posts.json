@@ -1,6 +1,6 @@
 {
   "signup": false,
-  "holdFree": true,
+  "holdFree": false,
   "topics": [
     {"id":"writing","name":"Learning to write","text":"Pencil grip, tired hands, messy pages and what helps."},
     {"id":"homework","name":"Calmer homework","text":"Getting through the afternoon without a battle."},
