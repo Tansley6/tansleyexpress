@@ -8,11 +8,11 @@
   "desc": "Printable pencil control book for children who are getting ready to write. Trace lines, shapes and pictures, then colour them in. PDF, R99.",
   "intro": ["Before letters come lines. This book gives little hands time to practise holding a pencil, following a line and staying in control, without any letters to worry about yet.", "Children help the bunny find the carrot and the panda find the bamboo, then trace shapes and pictures to colour in."],
   "inside": ["Straight, zigzag, curved and looping lines to trace", "Animal paths, such as the bird and the nest", "Shapes with their names, from circle to hexagon", "Fruit, flowers, ships and ocean animals to trace and colour", "A simple picture guide to holding a pencil", "Practice sheets and bonus pages"],
-  "good": "A good first book if your child is still getting used to a pencil. When lines and shapes feel easy, move on to My First Tracing Workbook.",
+  "good": "A good first book if your child is still getting used to a pencil. When lines and shapes feel easy, move on to Tracing Numbers, then Tracing Letters.",
   "amazonNote": "The Amazon paperback has a different cover and US spelling.",
   "pages": 106,
   "lang": "en",
-  "next": ["my-first-tracing-workbook", "traza"],
+  "next": ["tracing-numbers-workbook", "tracing-letters-workbook"],
   "samples": [[33, "Dotted paths from a bunny to a carrot"], [41, "Dotted paths from a panda to bamboo"], [55, "Circles and ovals to trace and colour"], [82, "Ships and boats to trace and colour"]]
  },
  {
@@ -24,10 +24,10 @@
   "desc": "Printable handwriting workbook for beginners. Trace lines, shapes, numbers 1 to 30 and the alphabet, then write your own name. PDF, R99.",
   "intro": ["This workbook takes your child from a first dotted line all the way to writing their own name, one calm page at a time.", "It starts with lines and shapes. Then come numbers, letters and first words, with plenty of room to practise each one."],
   "inside": ["Lines and patterns to warm up the hand", "Shapes to trace and colour", "Numbers 1 to 30 to trace, count and write", "The whole alphabet, in capital and small letters", "Find and trace pages, and missing numbers and letters", "I can write my name, and first sight words", "A picture guide to holding a pencil, and lined practice sheets"],
-  "good": "A good choice if your child can already follow a line and is ready for letters and numbers. If holding a pencil is still tricky, start with Trace and Colour Fun.",
+  "good": "A good book to finish with. It brings lines, letters and numbers together, so it works like a review after Trace and Colour Fun, Tracing Numbers and Tracing Letters.",
   "pages": 207,
   "lang": "en",
-  "next": ["tracing-numbers-workbook", "tracing-letters-workbook"],
+  "next": ["tracing-letters-workbook", "tracing-numbers-workbook"],
   "samples": [[37, "Hearts and stars to trace and colour"], [46, "The number 4 to count, colour and trace"], [118, "The letter C to trace, with a cake"], [165, "Sight words to trace and write"]]
  },
  {
@@ -39,7 +39,7 @@
   "desc": "Printable number tracing workbook. Trace, count and write every number from 0 to 100, with dots and arrows to show the way. PDF, R99.",
   "intro": ["Help your child write numbers with confidence, one small step at a time.", "Each big number has a dot that shows where to start and arrows that show which way to go. Children trace with a finger first, then with a pencil, and then write the number on their own."],
   "inside": ["Every number from 0 to 100", "Number words from zero to ten to trace and write", "Animals to count and colour", "Find the number, matching, missing numbers and dot to dot", "What comes next, what comes before, and which group has more", "Counting by tens and three charts to 100", "Practice pages and a certificate to finish"],
-  "good": "A good choice if your child can follow a line with a pencil and is ready for more number practice. If numbers and letters are both new, start with My First Tracing Workbook.",
+  "good": "A good choice if your child can follow a line with a pencil and is ready to write numbers. If holding a pencil is still tricky, start with Trace and Colour Fun.",
   "pages": 105,
   "lang": "en",
   "next": ["tracing-letters-workbook", "my-first-tracing-workbook"],
@@ -54,10 +54,10 @@
   "desc": "Printable alphabet tracing workbook. Trace capital and lowercase letters, short words, sight words and first sentences. PDF, R99.",
   "intro": ["From the first letter A to a whole sentence, this book takes your child there one small step at a time.", "Each big letter has numbered dots that show where to start and arrows that show which way to go. Children trace with a finger first, then with a pencil, and then write the letter on their own."],
   "inside": ["Capital and lowercase letters, A to Z", "Three pages for every letter: meet it, trace it and find it", "78 short words to trace, three for each letter", "40 sight words to read, trace and write", "Extra help with b and d, and with p and q", "First sentences to trace and copy", "Pages for your child to write their own name, and a certificate to finish"],
-  "good": "A good choice if your child can follow a line with a pencil and is ready for more letter practice. If numbers and letters are both new, start with My First Tracing Workbook.",
+  "good": "A good choice if your child can follow a line with a pencil and is ready to write letters. Next, use My First Tracing Workbook to review lines, letters and numbers together.",
   "pages": 107,
   "lang": "en",
-  "next": ["tracing-numbers-workbook", "my-first-tracing-workbook"],
+  "next": ["my-first-tracing-workbook", "tracing-numbers-workbook"],
   "samples": [[0, "The letter A to trace, with an axolotl to colour"], [0, "Rows of capital and lowercase A to trace and write"], [0, "Extra practice with the letters b and d"], [0, "First sentences to trace and copy"]]
  },
  {

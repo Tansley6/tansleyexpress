@@ -145,14 +145,9 @@ write("back-to-school.html", shell({
       <h2>Which book should we start with?</h2>
       <div class="cards">
 ${sideCard(tcf, "Start here if your child is still getting used to holding a pencil. Lines, shapes and pictures to trace. No letters yet.")}
-${sideCard(mft, "Start here if your child can follow a line and is ready for letters, numbers and writing their own name.")}
-      </div>
-    </section>
-    <section>
-      <h2>Ready for more practice?</h2>
-      <div class="cards">
-${sideCard(byKey("tracing-numbers-workbook"), "Every number from 0 to 100 to trace, count and write.")}
-${sideCard(byKey("tracing-letters-workbook"), "Capital and lowercase letters, sight words and first sentences.")}
+${sideCard(byKey("tracing-numbers-workbook"), "Next, numbers. Every number from 0 to 100 to trace, count and write.")}
+${sideCard(byKey("tracing-letters-workbook"), "Then letters. Capital and lowercase letters, sight words and first sentences.")}
+${sideCard(mft, "Finish with this one. Lines, letters and numbers together, like a review.")}
       </div>
     </section>
     <section>
