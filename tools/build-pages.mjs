@@ -149,6 +149,13 @@ ${sideCard(mft, "Start here if your child can follow a line and is ready for let
       </div>
     </section>
     <section>
+      <h2>Ready for more practice?</h2>
+      <div class="cards">
+${sideCard(byKey("tracing-numbers-workbook"), "Every number from 0 to 100 to trace, count and write.")}
+${sideCard(byKey("tracing-letters-workbook"), "Capital and lowercase letters, sight words and first sentences.")}
+      </div>
+    </section>
+    <section>
       <h2>Books in two languages</h2>
       <p>Instructions in Spanish or Italian, with English words too.</p>
       <div class="cards">
