@@ -66,6 +66,11 @@ const bookBox = b => {
       </div>
     </section>`;
 };
+// One free pack at a time: the newest one whose "from" date has come. Never promise more (Tania, 1 Jan 2027).
+// To look ahead: node tools/build-blog.mjs --date=2027-02-07
+const today = (process.argv.find(a => a.startsWith("--date=")) || "--date=" + new Date().toISOString().slice(0, 10)).slice(7);
+const pack = D.packs.filter(k => k.from <= today).sort((a, b) => b.from.localeCompare(a.from))[0];
+const bytes = fs.statSync(new URL(BASE.slice(1) + pack.file, root)).size, size = bytes < 1e6 ? Math.round(bytes / 1e3) + " KB" : Math.round(bytes / 1e6) + " MB";
 const free = signup ? `    <section class="free">
       <img src="${BASE}pictures/free-tracing-pages.webp" alt="Five tracing pages: lines, curves, bunnies, stars and a house." loading="lazy">
       <div>
@@ -80,12 +85,12 @@ const free = signup ? `    <section class="free">
         <p class="small">I will never share your address. <a href="/privacy.html">Privacy</a></p>
       </div>
     </section>` : `    <section class="free">
-      <img src="${BASE}pictures/free-tracing-pages.webp" alt="Five tracing pages: lines, curves, bunnies, stars and a house." loading="lazy">
+      <img src="${BASE}pictures/${pack.pic}" alt="${esc(pack.alt)}" loading="lazy">
       <div>
-        <h2>Five free tracing pages</h2>
-        <p>Five calm pages to print, one for each school day. Lines first, then shapes and a picture.</p>
-        <a class="btn" href="${BASE}five-free-tracing-pages.pdf">Open the free pages</a>
-        <p class="small">A PDF for A4 paper. No sign-up needed.</p>
+        <h2>${esc(pack.title)}</h2>
+        <p>${esc(pack.text)}</p>
+        <a class="btn" href="${BASE}${pack.file}">Open the free pages</a>
+        <p class="small">A PDF for A4 paper, ${size}. No sign-up needed.</p>
       </div>
     </section>`;
 

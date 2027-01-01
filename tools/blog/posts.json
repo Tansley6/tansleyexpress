@@ -1,5 +1,9 @@
 {
   "signup": false,
+  "packs": [
+    {"from": "2026-01-01", "title": "Five free tracing pages", "text": "Five calm pages to print, one for each school day. Lines first, then shapes and a picture.", "file": "five-free-tracing-pages.pdf", "pic": "free-tracing-pages.webp", "alt": "Five tracing pages: lines, curves, bunnies, stars and a house."},
+    {"from": "2027-02-07", "title": "Free Confidence Builder tracing sheets", "text": "Calm tracing practice: lines, patterns, shapes, numbers and capital letters, with a certificate at the end.", "file": "confidence-builder-tracing-sheets.pdf", "pic": "free-confidence-builder.webp", "alt": "Pages from Confidence Builder: the cover, lines, shapes, numbers and letters."}
+  ],
   "topics": [
     {"id":"writing","name":"Learning to write","text":"Pencil grip, tired hands, messy pages and what helps."},
     {"id":"homework","name":"Calmer homework","text":"Getting through the afternoon without a battle."},
