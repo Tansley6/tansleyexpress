@@ -1,27 +1,222 @@
 {
   "signup": false,
   "topics": [
-    {"id":"writing","name":"Learning to write","text":"Pencil grip, tired hands, messy pages and what helps."},
-    {"id":"homework","name":"Calmer homework","text":"Getting through the afternoon without a battle."},
-    {"id":"reading","name":"Reading and dyslexia","text":"Ways in, for children who find reading hard."},
-    {"id":"feelings","name":"Big feelings","text":"Overwhelm, meltdowns and staying close."}
+    {
+      "id": "writing",
+      "name": "Learning to write",
+      "text": "Pencil grip, tired hands, messy pages and what helps."
+    },
+    {
+      "id": "homework",
+      "name": "Calmer homework",
+      "text": "Getting through the afternoon without a battle."
+    },
+    {
+      "id": "reading",
+      "name": "Reading and dyslexia",
+      "text": "Ways in, for children who find reading hard."
+    },
+    {
+      "id": "feelings",
+      "name": "Big feelings",
+      "text": "Overwhelm, meltdowns and staying close."
+    }
   ],
   "coming": [
-    {"topic":"writing","title":"Grip, pressure and tired hands"},
-    {"topic":"writing","title":"Tools, tracing and left hands: what helps"},
-    {"topic":"reading","title":"Reading aloud with a child who finds reading hard"}
+    {
+      "topic": "writing",
+      "title": "Grip, pressure and tired hands"
+    },
+    {
+      "topic": "writing",
+      "title": "Tools, tracing and left hands: what helps"
+    },
+    {
+      "topic": "reading",
+      "title": "Reading aloud with a child who finds reading hard"
+    }
   ],
   "posts": [
     {
-      "slug":"why-homework-was-causing-so-much-stress-in-our-home",
-      "title":"Why homework was causing so much stress in our home, and what finally helped",
-      "seo":"Homework Battles: What Finally Helped in Our Home",
-      "desc":"A teacher and mum on why homework was a daily battle at home, the one question that changed it, and why sitting near your child counts as helping.",
-      "topic":"homework","date":"2027-01-10","minutes":5,
-      "pic":"homework.webp","alt":"A girl writes in a notebook at a kitchen table while her mum sits near her.",
-      "summary":"Homework felt like a battle because my daughter came home with an empty tank. What helped was letting her choose where to start, and sitting near her.",
-      "try":["Ask, \"What homework do you have today?\" Let your child explain it in their own words.","Then ask, \"Which one would you like to start with?\"","Sit near them. You don't have to do anything else."],
-      "book":{"img":"my-first-tracing","line":"For younger brothers and sisters, or a child just starting school. One calm page at the table while the homework gets done."}
+      "slug": "why-homework-was-causing-so-much-stress-in-our-home",
+      "title": "Why homework was causing so much stress in our home, and what finally helped",
+      "seo": "Homework Battles: What Finally Helped in Our Home",
+      "desc": "A teacher and mum on why homework was a daily battle at home, the one question that changed it, and why sitting near your child counts as helping.",
+      "topic": "homework",
+      "date": "2027-01-10",
+      "minutes": 5,
+      "pic": "homework.webp",
+      "alt": "A girl writes in a notebook at a kitchen table while her mum sits near her.",
+      "summary": "Homework felt like a battle because my daughter came home with an empty tank. What helped was letting her choose where to start, and sitting near her.",
+      "try": [
+        "Ask, \"What homework do you have today?\" Let your child explain it in their own words.",
+        "Then ask, \"Which one would you like to start with?\"",
+        "Sit near them. You don't have to do anything else."
+      ],
+      "book": {
+        "img": "my-first-tracing",
+        "line": "For younger brothers and sisters, or a child just starting school. One calm page at the table while the homework gets done."
+      }
+    },
+    {
+      "draft": true,
+      "slug": "grip-pressure-and-tired-hands-physical-side-of-handwriting",
+      "title": "Grip, pressure and tired hands: a parent's guide to the physical side of handwriting",
+      "seo": "Pencil Grip, Pressure and Tired Hands: A Parent's Guide",
+      "desc": "Understand pencil grip, writing pressure and tired hands, with practical ways to make handwriting more comfortable for your child.",
+      "topic": "writing",
+      "date": "2027-01-17",
+      "minutes": 4,
+      "pic": "grip.webp",
+      "alt": "A young girl draws with a short piece of crayon at a kitchen table, with broken crayons beside her.",
+      "summary": "A pencil grip doesn't have to look perfect. What matters is that your child is comfortable, in control and not in pain. A few playful minutes a day help the hand get stronger.",
+      "tryTitle": "Only have a minute today?",
+      "try": [
+        "Snap a crayon in half and let your child scribble with the short piece for thirty seconds."
+      ],
+      "book": {
+        "img": "trace-and-colour-fun",
+        "line": "Lines, curves and pictures to trace and colour. Gentle practice for the hand before the letters come."
+      },
+      "sources": [
+        {
+          "name": "American Occupational Therapy Association: pre-writing and handwriting skills (PDF)",
+          "url": "https://cysis.aota.org/wp-content/uploads/2025/06/cysis-pre-writing-handwriting-infographic-.pdf"
+        },
+        {
+          "name": "Berkshire Healthcare NHS: handwriting essentials",
+          "url": "https://www.berkshirehealthcare.nhs.uk/advice/fine-motor-skills/handwriting/essentials"
+        }
+      ],
+      "advice": true
+    },
+    {
+      "draft": true,
+      "slug": "tools-tracing-left-handed-writing-support",
+      "title": "Tools, tracing and left hands: what actually helps your child write",
+      "seo": "Pencil Grips, Tracing and Left-Handed Writing: What Helps",
+      "desc": "Practical handwriting support for pencil choice, left-handed writers, tracing, copying and colouring activities that build control.",
+      "topic": "writing",
+      "date": "2027-01-24",
+      "minutes": 5,
+      "pic": "tools.webp",
+      "alt": "A young boy writes with his left hand at a desk, with different pencils beside him.",
+      "summary": "Pencil grips can help, but they don't replace strong, comfortable hands. Left-handed children need a few small changes, not a different way of learning. And yes, colouring counts.",
+      "tryTitle": "Only have a minute today?",
+      "try": [
+        "Put out two or three different pencils and ask your child which one feels easiest."
+      ],
+      "book": {
+        "img": "animal-word-search",
+        "line": "Finding and circling words is quiet pencil practice that feels like a game."
+      },
+      "sources": [
+        {
+          "name": "Surrey County Council: helping left-handed writers",
+          "url": "https://www.surreycc.gov.uk/schools-and-learning/schools/at-school/extra-support-for-your-child/helping-your-child-at-school/helping-left-handed-writers"
+        },
+        {
+          "name": "NHS Wales children's occupational therapy: handwriting",
+          "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hand-writing/"
+        }
+      ],
+      "advice": true
+    },
+    {
+      "draft": true,
+      "slug": "reversed-letters-messy-handwriting-mixed-capitals",
+      "title": "Reversed letters, messy pages and mixed capitals: is your child's handwriting normal?",
+      "seo": "Reversed Letters and Messy Handwriting: Is It Normal?",
+      "desc": "Learn what messy writing, reversed letters and mixed capitals can mean, what is common in early writers and when to seek advice.",
+      "topic": "writing",
+      "date": "2027-02-07",
+      "minutes": 5,
+      "pic": "messy.webp",
+      "alt": "A young boy with glasses smiles at a page of big, uneven pencil loops.",
+      "summary": "Messy pages, a b that turns into a d, and capitals in the middle of a word are common while children learn to write. Watch for a pattern that doesn't ease over time, not one bad page.",
+      "tryTitle": "Only have a minute today?",
+      "try": [
+        "Ask your child to circle the one letter on the page they are proudest of."
+      ],
+      "book": {
+        "img": "my-first-tracing",
+        "line": "Lines, shapes, letters and numbers to trace, one calm page at a time."
+      },
+      "sources": [
+        {
+          "name": "Understood: questions about reversing letters and dyslexia",
+          "url": "https://www.understood.org/en/articles/faqs-about-reversing-letters-writing-letters-backwards-and-dyslexia"
+        },
+        {
+          "name": "Understood: what is dysgraphia?",
+          "url": "https://www.understood.org/en/articles/understanding-dysgraphia"
+        }
+      ],
+      "advice": true
+    },
+    {
+      "draft": true,
+      "slug": "wobbly-lines-slow-writing-daily-handwriting-practice",
+      "title": "Wobbly lines, slow writing and daily practice: keeping handwriting on track",
+      "seo": "How Much Handwriting Practice Does My Child Need?",
+      "desc": "Find realistic guidance for wobbly lines, uneven letter sizes, slow writing and short handwriting practice that protects confidence.",
+      "topic": "writing",
+      "date": "2027-02-14",
+      "minutes": 4,
+      "pic": "practice.webp",
+      "alt": "A young girl writes slowly on lined paper with a kitchen timer beside her.",
+      "summary": "Five to ten calm minutes is a good place to start. Wobbly lines and slow writing are part of learning, and readable matters more than neat.",
+      "tryTitle": "Only have a minute today?",
+      "try": [
+        "Set a timer for five minutes. Stop when it rings, even in the middle of a letter."
+      ],
+      "book": {
+        "img": "word-search-fun-100",
+        "line": "A few minutes with a pencil that doesn't feel like practice."
+      },
+      "sources": [
+        {
+          "name": "NHS Wales children's occupational therapy: handwriting",
+          "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hand-writing/"
+        },
+        {
+          "name": "Somerset NHS children's therapy service: handwriting",
+          "url": "https://www.somersetft.nhs.uk/children-and-young-peoples-therapy-service/handwriting/"
+        }
+      ],
+      "advice": true
+    },
+    {
+      "draft": true,
+      "slug": "child-wont-write-motivation-typing-when-to-get-help",
+      "title": "When your child won't write: motivation, typing and knowing when to get help",
+      "seo": "My Child Refuses to Write: What Helps and When to Get Support",
+      "desc": "Understand why a child may avoid handwriting, how typing fits in and which persistent signs may justify professional support.",
+      "topic": "writing",
+      "date": "2027-02-28",
+      "minutes": 4,
+      "pic": "wont-write.webp",
+      "alt": "A father and his young daughter sit on a rug and talk, with a closed notebook beside them.",
+      "summary": "Refusing to write is often a signal, not stubbornness. Start with a chat, not a worksheet. If there is real pain, or the struggle stays, ask for support.",
+      "tryTitle": "Only have a minute today?",
+      "try": [
+        "Ask, \"What is the tricky bit about writing for you?\" Write down your child's own words."
+      ],
+      "book": {
+        "img": "90-autumn-math-riddles",
+        "line": "Maths riddles that need only a few words on the page, for a day when writing feels like too much."
+      },
+      "sources": [
+        {
+          "name": "University of the Basque Country: handwriting practice and learning to read and write",
+          "url": "https://www.ehu.eus/en/web/campusa-magazine/-/childrens-reading-and-writing-develop-better-when-they-are-trained-in-handwriting"
+        },
+        {
+          "name": "Liverpool City Council: children's occupational therapy and handwriting",
+          "url": "https://liverpool.gov.uk/children-and-families/occupational-therapy-for-children/handwriting-support"
+        }
+      ],
+      "advice": true
     }
   ]
 }

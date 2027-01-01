@@ -31,3 +31,9 @@ figure{margin:0 0 1.6rem}figure img{border-radius:14px 14px 14px 4px}figcaption{
 .try h2{margin-top:0}.try ol{margin:0;padding-left:1.4rem;font-size:19px}.try li{margin:.5rem 0;padding-left:.3rem}
 @media(max-width:760px){.latest,.free{grid-template-columns:1fr}.week{grid-template-columns:110px minmax(0,1fr);align-items:start}.free img{max-width:300px}}
 button.btn{font:inherit;font-weight:600;cursor:pointer}
+.inpost{margin:0 0 1.6rem;padding:1.1rem 1.4rem;background:var(--paper);border:2px solid var(--line);border-radius:14px 14px 14px 4px}
+.post .inpost p{margin:0 0 .3rem}.inpost a{color:var(--navy)}.inpost ul{margin:0;padding-left:1.2rem}.inpost li{margin:.4rem 0}
+.post h2[id]{scroll-margin-top:5rem}
+.try h3{margin:0 0 .4rem;font-size:1.25rem}.post .try p{margin:0}
+.try.one{margin:1.4rem 0 1.8rem;background:#EDE5F4}
+.sources h2{font-size:1.3rem}.sources ul{margin:0 0 1rem;padding-left:1.2rem;font-size:17px}.sources li{margin:.4rem 0}

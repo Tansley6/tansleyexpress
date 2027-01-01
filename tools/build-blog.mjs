@@ -11,13 +11,15 @@ const code = read("index.html").match(/const ALL_BOOKS = \[[\s\S]*?\n\];/)[0];
 const BOOKS = new Function(code + "return ALL_BOOKS")();
 const topic = id => D.topics.find(t => t.id === id);
 const nice = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
-const posts = [...D.posts].sort((a, b) => b.date.localeCompare(a.date));
+// A post marked "draft" is left out until Tania says yes to it. Add --drafts to see them all.
+const posts = D.posts.filter(p => !p.draft || process.argv.includes("--drafts")).sort((a, b) => b.date.localeCompare(a.date));
 // Header and footer come from the back to school page, so the menus always match.
 const base = read("back-to-school.html");
 const header = base.match(/<header>[\s\S]*?<\/header>/)[0].replace(' aria-current="page"', "").replace(`<a href="${BASE}"`, `<a href="${BASE}" aria-current="page"`);
 const footer = base.match(/<footer>[\s\S]*?<\/footer>/)[0];
 if (!header.includes(BASE)) throw new Error("Menu link missing: run build-pages.mjs first");
 
+const hasPic = p => { const ok = fs.existsSync(new URL(`${BASE.slice(1)}pictures/${p.pic}`, root)); if (!ok && !p.draft) throw new Error("Picture missing: " + p.pic); return ok; };
 const page = ({ title, desc, path, image, type, ld, body }) => `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -100,11 +102,12 @@ for (const p of posts) {
       <p class="tag">${esc(topic(p.topic).name)}</p>
       <h1>${esc(p.title)}</h1>
       <div class="by"><img src="/tania-jacobs-profile.webp" alt="" width="56" height="56"><p>By Tania Jacobs, teacher and mum<br>${nice(p.date)} · ${p.minutes} minute read</p></div>
-      <figure><img src="${BASE}pictures/${p.pic}" width="1200" height="900" alt="${esc(p.alt)}"><figcaption>Picture made with AI.</figcaption></figure>
+${hasPic(p) ? `      <figure><img src="${BASE}pictures/${p.pic}" width="1200" height="900" alt="${esc(p.alt)}"><figcaption>Picture made with AI.</figcaption></figure>` : ""}
       <div class="note"><p><strong>The short version.</strong> ${esc(p.summary)}</p></div>
 ${read(`tools/blog/${p.slug}.html`).trim()}
-      <div class="try"><h2>Try this today</h2><ol>${p.try.map(t => `<li>${esc(t)}</li>`).join("")}</ol></div>
-      <p class="small">This is our story, not medical advice. If you are worried about your child, speak to their teacher or your doctor.</p>
+      <div class="try"><h2>${esc(p.tryTitle || "Try this today")}</h2>${p.try.length > 1 ? `<ol>${p.try.map(t => `<li>${esc(t)}</li>`).join("")}</ol>` : `<p>${esc(p.try[0])}</p>`}</div>
+${p.sources ? `      <div class="sources"><h2>Helpful sources</h2><ul>${p.sources.map(x => `<li><a href="${esc(x.url)}">${esc(x.name)}</a></li>`).join("")}</ul></div>
+` : ""}      <p class="small">${p.advice ? "This is general information, not a diagnosis or medical advice. If you are worried about your child, speak to their teacher, your doctor or an occupational therapist." : "This is our story, not medical advice. If you are worried about your child, speak to their teacher or your doctor."}</p>
     </article>
 ${bookBox(p.book)}
 ${free}`
