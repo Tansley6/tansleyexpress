@@ -116,7 +116,7 @@ ${free}`
 const [first, ...rest] = posts;
 write(BASE.slice(1) + "index.html", page({
   title: "For Parents: Calm Help With Writing, Homework and Reading | Tansley Express",
-  desc: "Honest tips from a teacher and mum: handwriting, homework, reading, dyslexia and big feelings. One new post a week, with free pages to print.",
+  desc: "Honest tips from a teacher and mum: handwriting, homework, reading, dyslexia and big feelings. One new post a week.",
   path: BASE, image: `${BASE}pictures/${first.pic}`, type: "website",
   ld: { "@context": "https://schema.org", "@type": "Blog", name: "Tansley Express: for parents", url: SITE + BASE, inLanguage: "en-GB", blogPost: posts.map(p => ({ "@type": "BlogPosting", headline: p.title, url: SITE + BASE + p.slug, datePublished: p.date })) },
   body: `    <h1>For parents</h1>
