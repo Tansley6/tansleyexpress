@@ -1,5 +1,6 @@
 {
   "signup": false,
+  "holdFree": false,
   "holdFree": true,
   "packs": [
     {"from": "2026-01-01", "title": "Five free tracing pages", "text": "Five calm pages to print, one for each school day. Lines first, then shapes and a picture.", "file": "five-free-tracing-pages.pdf", "pic": "free-tracing-pages.webp", "alt": "Five tracing pages: lines, curves, bunnies, stars and a house."},
