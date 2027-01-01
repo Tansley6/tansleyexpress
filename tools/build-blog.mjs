@@ -68,7 +68,8 @@ const bookBox = b => {
       </div>
     </section>`;
 };
-const free = signup ? `    <section class="free">
+// "holdFree": true hides the free pages box until Tania has passed the pages.
+const free = D.holdFree ? "" : signup ? `    <section class="free">
       <img src="${BASE}pictures/free-tracing-pages.webp" alt="Five tracing pages: lines, curves, bunnies, stars and a house." loading="lazy">
       <div>
         <h2>Five free tracing pages</h2>

@@ -1,5 +1,6 @@
 {
   "signup": false,
+  "holdFree": true,
   "topics": [
     {
       "id": "writing",
